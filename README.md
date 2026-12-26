@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hey, I'm MDK Bro!
 
-<!--
-**mdkbro905-byte/mdkbro905-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Engineering Student | Software Developer | Tech Entrepreneur
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Engineering student passionate about programming, software development, technology, innovation, and entrepreneurship.
+
+### 🚀 About Me
+- 🎓 Studying Computer Engineering.
+- 💻 Learning C++ and Object-Oriented Programming.
+- 🧠 Interested in problem-solving and software engineering.
+- 🌍 Exploring technology and future business opportunities.
+- 🎯 Working towards becoming a skilled software developer and tech entrepreneur.
+
+### 🛠️ Current Skills
+- C++
+- Object-Oriented Programming (OOP)
+- Git & GitHub
+- Microsoft Word and Excel
+
+### 🎯 Future Goals
+- Master multiple programming languages.
+- Build real-world software projects.
+- Explore Artificial Intelligence and modern technologies.
+- Build innovative technology-based businesses.
+
+### 🤝 Let's Connect
+I'm always interested in learning, building, and exploring new ideas.
+
+---
+
+**MDK Bro — Building Technology, Creating Opportunities.**
